@@ -54,3 +54,6 @@ body { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
     .store-page .col-4 figure { height: auto; }
     .store-page .col-4 img { max-height: 300px; }
 }
+
+
+header .col-text h2, .col-1 > h3 { line-height: 1.8 }
