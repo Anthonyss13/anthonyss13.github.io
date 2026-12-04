@@ -36,22 +36,21 @@
                         <img src="assets/img/candle-1.jpg" alt="Gin and tonic candle in a glass jar">
                         <h3>Gin and Tonic Candle</h3>
                         <p>€14.91</p>
-                        <button class="button" type="button" aria-label="Add Gin and Tonic Candle to cart">Add to cart <span aria-hidden="true">→</span></button>
+                        <span class="button">Add to cart <span aria-hidden="true">→</span></span>
                     </article>
                     <article class="candle">
                         <img src="assets/img/candle-2.jpg" alt="Apple strudel candle beside fruit">
                         <h3>Apple Strudel Candle</h3>
                         <p>€14.91</p>
-                        <button class="button" type="button" aria-label="Add Apple Strudel Candle to cart">Add to cart <span aria-hidden="true">→</span></button>
+                        <span class="button">Add to cart <span aria-hidden="true">→</span></span>
                     </article>
                     <article class="candle">
                         <img src="assets/img/candle-3.jpg" alt="A group of lavender candles">
                         <h3>Lavender Candle</h3>
                         <p>€29.89</p>
-                        <button class="button" type="button" aria-label="Add Lavender Candle to cart">Add to cart <span aria-hidden="true">→</span></button>
+                        <span class="button">Add to cart <span aria-hidden="true">→</span></span>
                     </article>
                 </div>
-                <p id="cart-status" role="status" hidden></p>
             </div>
         </section>
 
@@ -122,18 +121,5 @@
             </div>
         </section>
     </main>
-    <script>
-        const cartStatus = document.querySelector('#cart-status');
-        let cartCount = 0;
-
-        document.querySelectorAll('.candle button').forEach((button) => {
-            button.addEventListener('click', () => {
-                const candle = button.closest('.candle').querySelector('h3').textContent;
-                cartCount += 1;
-                cartStatus.hidden = false;
-                cartStatus.textContent = `${candle} added to the sample cart. Total items: ${cartCount}.`;
-            });
-        });
-    </script>
 </body>
 </html>
