@@ -29,8 +29,6 @@ header .container-media video { width: 100%; height: 100%; object-fit: cover; }
 .product-section p { font-size: var(--font-size-base); line-height: 1.6; margin-bottom: 24px; }
 .product-section figure { margin: 0 0 24px; }
 .product-section figure img { display: block; width: 100%; height: auto; }
-.product-section .shop-link { display: inline-block; padding: 12px 30px; border-radius: 50px; background: var(--black-000); color: var(--white-000); text-decoration: none; font-family: inherit; font-size: 1rem; font-weight: 700; line-height: 1.5; }
-.shop-link:hover { background: #333; }
 a:focus-visible { outline: 3px solid #65a30d; outline-offset: 5px; }
 .section-selector-4 { padding: 5% 9% 6%; text-align: center; }
 .section-selector-4 > h2 { font-size: var(--font-size-xxl); margin-bottom: 16px; }

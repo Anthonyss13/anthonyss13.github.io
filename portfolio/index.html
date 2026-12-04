@@ -239,6 +239,8 @@
 
 
     <link rel="stylesheet" href="../assets/css/custom.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicons/favicon-32x32.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css">
 </head>
 
 <body>
@@ -369,5 +371,36 @@
     </div>
     <p class="mt-5"><a class="underline" href="../privacy.html">Privacy &amp; Legal</a></p>
 </footer>
+<script src="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.js" data-cfasync="false"></script>
+<script>
+    function enableTracking() {
+        if (window.dataLayer) return;
+        window.dataLayer = [];
+        function gtag() { window.dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-G3R93SPWFP');
+        const tag = document.createElement('script');
+        tag.async = true;
+        tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-G3R93SPWFP';
+        document.head.append(tag);
+
+        window.__insp = window.__insp || [];
+        window.__insp.push(['wid', 1302321613]);
+        const inspectlet = document.createElement('script');
+        inspectlet.id = 'inspsync';
+        inspectlet.async = true;
+        inspectlet.src = 'https://cdn.inspectlet.com/inspectlet.js?wid=1302321613&r='
+            + Math.floor(Date.now() / 3600000);
+        document.head.append(inspectlet);
+    }
+
+    window.cookieconsent.initialise({
+        type: 'opt-in',
+        palette: { popup: { background: '#000' }, button: { background: '#f1d600' } },
+        content: { href: '../privacy.html' },
+        onInitialise: function () { if (this.hasConsented()) enableTracking(); },
+        onStatusChange: function () { if (this.hasConsented()) enableTracking(); }
+    });
+</script>
 </body>
 </html>
