@@ -2,3 +2,73 @@
 body { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
 
 header .col-text h2, .col-1 > h3 { line-height: 1.8 }
+
+
+.ca3 {
+    --brand-base: #102522;
+    --brand-dark: #0a1b19;
+    --brand-panel: #173a33;
+    --brand-field: #20453c;
+    --brand-text: #f4fbf8;
+    --brand-muted: #c9ded6;
+    --brand-accent: #a7f3d0;
+    --brand-highlight: #d1fae5;
+    --brand-hover: #6ee7b7;
+    background: var(--brand-base);
+    color: var(--brand-text);
+    font-family: "Source Sans 3", sans-serif;
+}
+
+body.ca3 h1, body.ca3 h2, body.ca3 h3 {
+    font-family: Outfit, sans-serif;
+}
+
+.ca3 .brand img, .ca3 .site-nav-logo img {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+}
+
+.ca3-legacy nav, .ca3-legacy footer {
+    background-color: var(--brand-dark);
+}
+
+.ca3-legacy header {
+    background-color: var(--brand-panel);
+}
+
+.ca3-legacy section.theme-dark {
+    background-color: var(--brand-base);
+}
+
+.ca3-legacy header h1,
+.ca3-legacy header h2,
+.ca3-legacy footer h2,
+.ca3-legacy footer h3,
+.ca3-legacy footer p,
+.ca3-legacy section h3,
+.ca3-legacy section p {
+    color: var(--brand-text);
+}
+
+.ca3-legacy header a:link, .ca3-legacy header a:visited,
+.ca3-legacy footer a:link, .ca3-legacy footer a:visited,
+.ca3-legacy nav .links-wrapper a:not(.btn) {
+    color: var(--brand-accent);
+}
+
+.ca3-legacy nav .links-wrapper a.btn,
+.ca3-legacy .section-selector-1 a.btn:link,
+.ca3-legacy .section-selector-1 a.btn:visited {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--brand-dark);
+}
+
+.ca3-legacy nav .links-wrapper a.btn:hover,
+.ca3-legacy .section-selector-1 a.btn:hover,
+.ca3-legacy .section-selector-1 a.btn:focus-visible {
+    background-color: var(--brand-highlight);
+    border-color: var(--brand-highlight);
+    color: var(--brand-dark);
+}
